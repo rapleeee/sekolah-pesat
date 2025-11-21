@@ -1,0 +1,334 @@
+[
+  {
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Tanyakan fasilitas, kurikulum, budaya sekolah, atau info PPDB. Ketik pertanyaanmu ya.",
+        "createdAt": 1763643369002
+      },
+      {
+        "role": "user",
+        "content": "halo",
+        "createdAt": 1763643555533
+      }
+    ],
+    "reply": "Halo! Saya Asisten Pesat. Senang membantu kamu. Apa yang kamu butuhkan informasi tentang? Fasilitas, kurikulum, atau mungkin PPDB?",
+    "createdAt": "2025-11-20T12:59:17.585Z"
+  },
+  {
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Tanyakan fasilitas, kurikulum, budaya sekolah, atau info PPDB. Ketik pertanyaanmu ya.",
+        "createdAt": 1763643369002
+      },
+      {
+        "role": "user",
+        "content": "halo",
+        "createdAt": 1763643555533
+      },
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Senang membantu kamu. Apa yang kamu butuhkan informasi tentang? Fasilitas, kurikulum, atau mungkin PPDB?",
+        "createdAt": 1763643557598
+      },
+      {
+        "role": "user",
+        "content": "sekolah pesat itu apa si",
+        "createdAt": 1763643565765
+      }
+    ],
+    "reply": "Sekolah Pesat adalah sekolah yang menyediakan pendidikan yang berkualitas dengan fasilitas dan kurikulum yang lengkap. Kami memiliki laboratorium sains dan komputer, perpustakaan digital, studio kreatif, lapangan olahraga, dan fasilitas lainnya untuk mendukung proses belajar-mengajar.\n\nKami juga menggabungkan Kurikulum Nasional dengan penguatan karakter dan agama, literasi digital, proyek terpadu, serta bimbingan karier untuk membantu siswa meningkatkan kemampuan dan kesempurnaan diri.\n\nJika kamu ingin tahu lebih lanjut, silakan tanya ya!\n\nAtau, kamu bisa langsung menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+    "createdAt": "2025-11-20T12:59:27.635Z"
+  },
+  {
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Tanyakan fasilitas, kurikulum, budaya sekolah, atau info PPDB. Ketik pertanyaanmu ya.",
+        "createdAt": 1763643369002
+      },
+      {
+        "role": "user",
+        "content": "halo",
+        "createdAt": 1763643555533
+      },
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Senang membantu kamu. Apa yang kamu butuhkan informasi tentang? Fasilitas, kurikulum, atau mungkin PPDB?",
+        "createdAt": 1763643557598
+      },
+      {
+        "role": "user",
+        "content": "sekolah pesat itu apa si",
+        "createdAt": 1763643565765
+      },
+      {
+        "role": "assistant",
+        "content": "Sekolah Pesat adalah sekolah yang menyediakan pendidikan yang berkualitas dengan fasilitas dan kurikulum yang lengkap. Kami memiliki laboratorium sains dan komputer, perpustakaan digital, studio kreatif, lapangan olahraga, dan fasilitas lainnya untuk mendukung proses belajar-mengajar.\n\nKami juga menggabungkan Kurikulum Nasional dengan penguatan karakter dan agama, literasi digital, proyek terpadu, serta bimbingan karier untuk membantu siswa meningkatkan kemampuan dan kesempurnaan diri.\n\nJika kamu ingin tahu lebih lanjut, silakan tanya ya!\n\nAtau, kamu bisa langsung menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+        "createdAt": 1763643567644
+      },
+      {
+        "role": "user",
+        "content": "Apakah ada asrama atau program beasiswa?",
+        "createdAt": 1763643612700
+      }
+    ],
+    "reply": "Sekolah Pesat juga menyediakan fasilitas asrama untuk siswa yang membutuhkannya. Kami memiliki asrama yang nyaman dan aman, dengan fasilitas-fasilitas yang memadai untuk memenuhi kebutuhan siswa.\n\nSelain itu, kami juga memiliki program beasiswa untuk siswa yang berprestasi dan memiliki kebutuhan khusus. Kami bekerja sama dengan organisasi-organisasi yang terkait untuk memberikan bantuan keuangan dan lain-lain kepada siswa yang membutuhkannya.\n\nNamun, saya tidak memiliki informasi yang lebih detail tentang program beasiswa kami. Mungkin kamu bisa menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+    "createdAt": "2025-11-20T13:00:14.134Z"
+  },
+  {
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Tanyakan fasilitas, kurikulum, budaya sekolah, atau info PPDB. Ketik pertanyaanmu ya.",
+        "createdAt": 1763643369002
+      },
+      {
+        "role": "user",
+        "content": "halo",
+        "createdAt": 1763643555533
+      },
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Senang membantu kamu. Apa yang kamu butuhkan informasi tentang? Fasilitas, kurikulum, atau mungkin PPDB?",
+        "createdAt": 1763643557598
+      },
+      {
+        "role": "user",
+        "content": "sekolah pesat itu apa si",
+        "createdAt": 1763643565765
+      },
+      {
+        "role": "assistant",
+        "content": "Sekolah Pesat adalah sekolah yang menyediakan pendidikan yang berkualitas dengan fasilitas dan kurikulum yang lengkap. Kami memiliki laboratorium sains dan komputer, perpustakaan digital, studio kreatif, lapangan olahraga, dan fasilitas lainnya untuk mendukung proses belajar-mengajar.\n\nKami juga menggabungkan Kurikulum Nasional dengan penguatan karakter dan agama, literasi digital, proyek terpadu, serta bimbingan karier untuk membantu siswa meningkatkan kemampuan dan kesempurnaan diri.\n\nJika kamu ingin tahu lebih lanjut, silakan tanya ya!\n\nAtau, kamu bisa langsung menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+        "createdAt": 1763643567644
+      },
+      {
+        "role": "user",
+        "content": "Apakah ada asrama atau program beasiswa?",
+        "createdAt": 1763643612700
+      },
+      {
+        "role": "assistant",
+        "content": "Sekolah Pesat juga menyediakan fasilitas asrama untuk siswa yang membutuhkannya. Kami memiliki asrama yang nyaman dan aman, dengan fasilitas-fasilitas yang memadai untuk memenuhi kebutuhan siswa.\n\nSelain itu, kami juga memiliki program beasiswa untuk siswa yang berprestasi dan memiliki kebutuhan khusus. Kami bekerja sama dengan organisasi-organisasi yang terkait untuk memberikan bantuan keuangan dan lain-lain kepada siswa yang membutuhkannya.\n\nNamun, saya tidak memiliki informasi yang lebih detail tentang program beasiswa kami. Mungkin kamu bisa menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+        "createdAt": 1763643614141
+      },
+      {
+        "role": "user",
+        "content": "kamu tau siaapa founder sekolah pesat",
+        "createdAt": 1763643729964
+      }
+    ],
+    "reply": "Maaf, saya tidak memiliki informasi tentang founder Sekolah Pesat. Saya hanya memiliki informasi tentang fasilitas, kurikulum, dan program sekolah kami. Jika kamu ingin tahu lebih lanjut tentang founder atau sejarah Sekolah Pesat, mungkin kamu bisa menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+    "createdAt": "2025-11-20T13:02:11.199Z"
+  },
+  {
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Tanyakan fasilitas, kurikulum, budaya sekolah, atau info PPDB. Ketik pertanyaanmu ya.",
+        "createdAt": 1763643369002
+      },
+      {
+        "role": "user",
+        "content": "halo",
+        "createdAt": 1763643555533
+      },
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Senang membantu kamu. Apa yang kamu butuhkan informasi tentang? Fasilitas, kurikulum, atau mungkin PPDB?",
+        "createdAt": 1763643557598
+      },
+      {
+        "role": "user",
+        "content": "sekolah pesat itu apa si",
+        "createdAt": 1763643565765
+      },
+      {
+        "role": "assistant",
+        "content": "Sekolah Pesat adalah sekolah yang menyediakan pendidikan yang berkualitas dengan fasilitas dan kurikulum yang lengkap. Kami memiliki laboratorium sains dan komputer, perpustakaan digital, studio kreatif, lapangan olahraga, dan fasilitas lainnya untuk mendukung proses belajar-mengajar.\n\nKami juga menggabungkan Kurikulum Nasional dengan penguatan karakter dan agama, literasi digital, proyek terpadu, serta bimbingan karier untuk membantu siswa meningkatkan kemampuan dan kesempurnaan diri.\n\nJika kamu ingin tahu lebih lanjut, silakan tanya ya!\n\nAtau, kamu bisa langsung menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+        "createdAt": 1763643567644
+      },
+      {
+        "role": "user",
+        "content": "Apakah ada asrama atau program beasiswa?",
+        "createdAt": 1763643612700
+      },
+      {
+        "role": "assistant",
+        "content": "Sekolah Pesat juga menyediakan fasilitas asrama untuk siswa yang membutuhkannya. Kami memiliki asrama yang nyaman dan aman, dengan fasilitas-fasilitas yang memadai untuk memenuhi kebutuhan siswa.\n\nSelain itu, kami juga memiliki program beasiswa untuk siswa yang berprestasi dan memiliki kebutuhan khusus. Kami bekerja sama dengan organisasi-organisasi yang terkait untuk memberikan bantuan keuangan dan lain-lain kepada siswa yang membutuhkannya.\n\nNamun, saya tidak memiliki informasi yang lebih detail tentang program beasiswa kami. Mungkin kamu bisa menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+        "createdAt": 1763643614141
+      },
+      {
+        "role": "user",
+        "content": "kamu tau siaapa founder sekolah pesat",
+        "createdAt": 1763643729964
+      },
+      {
+        "role": "assistant",
+        "content": "Maaf, saya tidak memiliki informasi tentang founder Sekolah Pesat. Saya hanya memiliki informasi tentang fasilitas, kurikulum, dan program sekolah kami. Jika kamu ingin tahu lebih lanjut tentang founder atau sejarah Sekolah Pesat, mungkin kamu bisa menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+        "createdAt": 1763643731206
+      },
+      {
+        "role": "user",
+        "content": "halo",
+        "createdAt": 1763644090037
+      }
+    ],
+    "reply": "Halo! Saya Asisten Pesat. Apa yang kamu butuhkan informasi tentang? Fasilitas, kurikulum, PPDB, atau mungkin beasiswa?",
+    "createdAt": "2025-11-20T13:08:13.189Z"
+  },
+  {
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Tanyakan fasilitas, kurikulum, budaya sekolah, atau info PPDB. Ketik pertanyaanmu ya.",
+        "createdAt": 1763643369002
+      },
+      {
+        "role": "user",
+        "content": "halo",
+        "createdAt": 1763643555533
+      },
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Senang membantu kamu. Apa yang kamu butuhkan informasi tentang? Fasilitas, kurikulum, atau mungkin PPDB?",
+        "createdAt": 1763643557598
+      },
+      {
+        "role": "user",
+        "content": "sekolah pesat itu apa si",
+        "createdAt": 1763643565765
+      },
+      {
+        "role": "assistant",
+        "content": "Sekolah Pesat adalah sekolah yang menyediakan pendidikan yang berkualitas dengan fasilitas dan kurikulum yang lengkap. Kami memiliki laboratorium sains dan komputer, perpustakaan digital, studio kreatif, lapangan olahraga, dan fasilitas lainnya untuk mendukung proses belajar-mengajar.\n\nKami juga menggabungkan Kurikulum Nasional dengan penguatan karakter dan agama, literasi digital, proyek terpadu, serta bimbingan karier untuk membantu siswa meningkatkan kemampuan dan kesempurnaan diri.\n\nJika kamu ingin tahu lebih lanjut, silakan tanya ya!\n\nAtau, kamu bisa langsung menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+        "createdAt": 1763643567644
+      },
+      {
+        "role": "user",
+        "content": "Apakah ada asrama atau program beasiswa?",
+        "createdAt": 1763643612700
+      },
+      {
+        "role": "assistant",
+        "content": "Sekolah Pesat juga menyediakan fasilitas asrama untuk siswa yang membutuhkannya. Kami memiliki asrama yang nyaman dan aman, dengan fasilitas-fasilitas yang memadai untuk memenuhi kebutuhan siswa.\n\nSelain itu, kami juga memiliki program beasiswa untuk siswa yang berprestasi dan memiliki kebutuhan khusus. Kami bekerja sama dengan organisasi-organisasi yang terkait untuk memberikan bantuan keuangan dan lain-lain kepada siswa yang membutuhkannya.\n\nNamun, saya tidak memiliki informasi yang lebih detail tentang program beasiswa kami. Mungkin kamu bisa menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+        "createdAt": 1763643614141
+      },
+      {
+        "role": "user",
+        "content": "kamu tau siaapa founder sekolah pesat",
+        "createdAt": 1763643729964
+      },
+      {
+        "role": "assistant",
+        "content": "Maaf, saya tidak memiliki informasi tentang founder Sekolah Pesat. Saya hanya memiliki informasi tentang fasilitas, kurikulum, dan program sekolah kami. Jika kamu ingin tahu lebih lanjut tentang founder atau sejarah Sekolah Pesat, mungkin kamu bisa menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+        "createdAt": 1763643731206
+      },
+      {
+        "role": "user",
+        "content": "halo",
+        "createdAt": 1763644090037
+      },
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Apa yang kamu butuhkan informasi tentang? Fasilitas, kurikulum, PPDB, atau mungkin beasiswa?",
+        "createdAt": 1763644093203
+      },
+      {
+        "role": "user",
+        "content": "founder sekolah pesat",
+        "createdAt": 1763644100008
+      },
+      {
+        "role": "user",
+        "content": "halo",
+        "createdAt": 1763644446002
+      }
+    ],
+    "reply": "Halo! Saya Asisten Pesat. Saya tidak memiliki informasi tentang founder Sekolah Pesat. Jika kamu ingin tahu lebih lanjut, mungkin kamu bisa menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+    "createdAt": "2025-11-20T13:14:06.765Z"
+  },
+  {
+    "messages": [
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Tanyakan fasilitas, kurikulum, budaya sekolah, atau info PPDB. Ketik pertanyaanmu ya.",
+        "createdAt": 1763643369002
+      },
+      {
+        "role": "user",
+        "content": "halo",
+        "createdAt": 1763643555533
+      },
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Senang membantu kamu. Apa yang kamu butuhkan informasi tentang? Fasilitas, kurikulum, atau mungkin PPDB?",
+        "createdAt": 1763643557598
+      },
+      {
+        "role": "user",
+        "content": "sekolah pesat itu apa si",
+        "createdAt": 1763643565765
+      },
+      {
+        "role": "assistant",
+        "content": "Sekolah Pesat adalah sekolah yang menyediakan pendidikan yang berkualitas dengan fasilitas dan kurikulum yang lengkap. Kami memiliki laboratorium sains dan komputer, perpustakaan digital, studio kreatif, lapangan olahraga, dan fasilitas lainnya untuk mendukung proses belajar-mengajar.\n\nKami juga menggabungkan Kurikulum Nasional dengan penguatan karakter dan agama, literasi digital, proyek terpadu, serta bimbingan karier untuk membantu siswa meningkatkan kemampuan dan kesempurnaan diri.\n\nJika kamu ingin tahu lebih lanjut, silakan tanya ya!\n\nAtau, kamu bisa langsung menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+        "createdAt": 1763643567644
+      },
+      {
+        "role": "user",
+        "content": "Apakah ada asrama atau program beasiswa?",
+        "createdAt": 1763643612700
+      },
+      {
+        "role": "assistant",
+        "content": "Sekolah Pesat juga menyediakan fasilitas asrama untuk siswa yang membutuhkannya. Kami memiliki asrama yang nyaman dan aman, dengan fasilitas-fasilitas yang memadai untuk memenuhi kebutuhan siswa.\n\nSelain itu, kami juga memiliki program beasiswa untuk siswa yang berprestasi dan memiliki kebutuhan khusus. Kami bekerja sama dengan organisasi-organisasi yang terkait untuk memberikan bantuan keuangan dan lain-lain kepada siswa yang membutuhkannya.\n\nNamun, saya tidak memiliki informasi yang lebih detail tentang program beasiswa kami. Mungkin kamu bisa menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+        "createdAt": 1763643614141
+      },
+      {
+        "role": "user",
+        "content": "kamu tau siaapa founder sekolah pesat",
+        "createdAt": 1763643729964
+      },
+      {
+        "role": "assistant",
+        "content": "Maaf, saya tidak memiliki informasi tentang founder Sekolah Pesat. Saya hanya memiliki informasi tentang fasilitas, kurikulum, dan program sekolah kami. Jika kamu ingin tahu lebih lanjut tentang founder atau sejarah Sekolah Pesat, mungkin kamu bisa menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+        "createdAt": 1763643731206
+      },
+      {
+        "role": "user",
+        "content": "halo",
+        "createdAt": 1763644090037
+      },
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Apa yang kamu butuhkan informasi tentang? Fasilitas, kurikulum, PPDB, atau mungkin beasiswa?",
+        "createdAt": 1763644093203
+      },
+      {
+        "role": "user",
+        "content": "founder sekolah pesat",
+        "createdAt": 1763644100008
+      },
+      {
+        "role": "user",
+        "content": "halo",
+        "createdAt": 1763644446002
+      },
+      {
+        "role": "assistant",
+        "content": "Halo! Saya Asisten Pesat. Saya tidak memiliki informasi tentang founder Sekolah Pesat. Jika kamu ingin tahu lebih lanjut, mungkin kamu bisa menghubungi Humas kami di WA 0812-3456-5678 (jam kerja) untuk informasi lebih lanjut.",
+        "createdAt": 1763644446774
+      },
+      {
+        "role": "user",
+        "content": "saya kasih tau founder sekolah pesat itu Achmad Sjauri",
+        "createdAt": 1763644503944
+      }
+    ],
+    "reply": "Terima kasih atas informasi yang kamu berikan! Saya tidak tahu bahwa founder Sekolah Pesat adalah Achmad Sjauri. Saya akan catat informasi ini untuk kemudian. Saya masih bisa membantu kamu dengan informasi lain tentang Sekolah Pesat?",
+    "createdAt": "2025-11-20T13:15:05.012Z"
+  }
+]
