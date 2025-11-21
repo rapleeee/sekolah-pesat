@@ -16,14 +16,14 @@ export function HeroSection() {
           </p>
           <div className="space-y-4">
             <h1 className="text-4xl font-black leading-tight text-[#0f1b61] md:text-5xl">
-              Sekolah Umum
+              Sekolah Pesat di Bogor
               <br />
-              Berbasis Keagamaan
+              Umum Berbasis Keagamaan
             </h1>
             <p className="max-w-2xl text-lg text-neutral-700">
-              Sekolah Pesat menghadirkan pendidikan umum berbasis keagamaan yang berpadu dengan
-              pengembangan talenta, teknologi, dan pembelajaran modern dengan pondasi nilai
-              keagamaan yang kuat.
+              Sekolah Pesat di Bogor menghadirkan pendidikan SMP, SMA, dan SMK berbasis keagamaan
+              yang berpadu dengan pengembangan talenta, teknologi, dan pembelajaran modern
+              berpondasi karakter Islami yang kuat.
             </p>
           </div>
           <div className="flex flex-wrap gap-4">
@@ -131,7 +131,7 @@ export async function NewsSection() {
         <HeaderBlock
           eyebrow="News & Agenda"
           title="Kabar terbaru, agenda, dan prestasi siswa"
-          description="Bento grid siap diganti admin: berita, prestasi, kegiatan talenta, dan info PPDB."
+          description="Update resmi Sekolah Pesat: informasi PPDB terbaru, agenda kegiatan sekolah, prestasi talenta, dan kehidupan boarding di Bogor."
         />
         <div className="grid gap-6 lg:grid-cols-[3fr_2fr]">
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">

@@ -58,14 +58,18 @@ export default function PpdbPage() {
         <Container className="space-y-16">
           <section className="pt-16">
             <div className="space-y-2">
-              <h1 className=" text-[#b37400]">
-                PPDB Sekolah Pesat · Tahun Ajaran 2026/2027
-              </h1>
+              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#b37400]">
+                PPDB Sekolah Pesat Bogor · Tahun Ajaran 2026/2027
+              </p>
               <h1 className="text-4xl font-black leading-tight text-neutral-900">
-                Form Pendaftaran Calon Siswa Baru
+                Formulir PPDB Online Calon Siswa Baru
               </h1>
               <p className="text-base text-neutral-600 md:text-lg">
-                Lengkapi formulir berikut untuk memulai proses pendaftaran di SMP, SMA, dan SMK Pesat. Isikan data siswa dan orang tua/wali dengan benar, unggah berkas pendukung, lalu simpan draft jika ingin melanjutkan nanti.
+                Lengkapi formulir berikut untuk memulai proses PPDB Sekolah Pesat Bogor tahun
+                ajaran 2026/2027. Pendaftaran dibuka untuk jenjang SMP, SMA, dan SMK Pesat berbasis
+                keagamaan dengan sistem boarding modern. Isikan data siswa dan orang tua/wali
+                dengan benar, unggah berkas pendukung, lalu simpan draft jika ingin melanjutkan
+                pengisian di lain waktu.
               </p>
               <div className="grid gap-4 sm:grid-cols-3 mb-12 mt-8">
                 {highlights.map((item) => (

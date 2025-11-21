@@ -20,7 +20,9 @@ export function NavBar() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 bg-[#f5f3ee] shadow-sm">
       <Container className="flex items-center justify-between gap-4 py-3">
-        <Logo />
+        <Link href="/">
+          <Logo />
+        </Link>
         <nav className="hidden items-center gap-8 text-sm font-semibold uppercase tracking-tight text-neutral-900 md:flex">
           {NAV_LINKS.map((link) => (
             <Link key={link.label} href={link.href} className="hover:text-[#ffc32b]">
